@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+
+@theme {
+  --font-Space:"Space Grotesk", sans-serif; 
+  --font-Inter:"Inter", sans-serif;
+}
